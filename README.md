@@ -6,6 +6,12 @@ ER Diagram link:
 https://drive.google.com/file/d/1VkEx7GrcLrd65vXv6RnB8e2syNDGMAb2/view?usp=sharing
 
 ---
+## Demo
+
+Demo link:  
+https://drive.google.com/file/d/11Y8A5x02Fyt9zJC_8hQQTQzyp2xZIWGN/view?usp=sharing
+
+---
 
 ## Database Setup
 
