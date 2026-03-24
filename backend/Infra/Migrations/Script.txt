@@ -1,0 +1,43 @@
+﻿CREATE DATABASE DeptEmpPortal;
+GO
+
+USE DeptEmpPortal;
+GO
+
+CREATE TABLE Departments
+(
+    Id UNIQUEIDENTIFIER NOT NULL PRIMARY KEY,
+    DepartmentCode NVARCHAR(20) NOT NULL,
+    DepartmentName NVARCHAR(100) NOT NULL,
+    IsActive BIT NOT NULL DEFAULT 1,
+    CreatedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    UpdatedAt DATETIME2 NULL
+);
+GO
+
+ALTER TABLE Departments
+ADD CONSTRAINT UQ_Departments_DepartmentCode UNIQUE (DepartmentCode);
+GO
+
+CREATE TABLE Employees
+(
+    Id UNIQUEIDENTIFIER NOT NULL PRIMARY KEY,
+    FirstName NVARCHAR(50) NOT NULL,
+    LastName NVARCHAR(50) NOT NULL,
+    EmailAddress NVARCHAR(150) NOT NULL,
+    DateOfBirth DATE NOT NULL,
+    Salary DECIMAL(18,2) NOT NULL,
+    DepartmentId UNIQUEIDENTIFIER NOT NULL,
+    IsActive BIT NOT NULL DEFAULT 1,
+    CreatedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    UpdatedAt DATETIME2 NULL,
+
+    CONSTRAINT FK_Employees_Departments
+        FOREIGN KEY (DepartmentId) REFERENCES Departments(Id)
+);
+GO
+
+ALTER TABLE Employees
+ADD CONSTRAINT UQ_Employees_EmailAddress UNIQUE (EmailAddress);
+GO
+
