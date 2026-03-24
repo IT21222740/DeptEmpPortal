@@ -32,18 +32,31 @@ https://drive.google.com/file/d/1VkEx7GrcLrd65vXv6RnB8e2syNDGMAb2/view?usp=shari
 
 ## Backend Setup
 
-Navigate to the backend folder:
+### Open Backend in Visual Studio
+
+1. Navigate to the backend directory:
 
 ```bash
 cd backend
 ```
 
-Restore dependencies and run the backend:
+2. Open the solution file in Visual Studio:
 
-```bash
-dotnet restore
-dotnet run
-```
+- Locate: `backend.sln`
+- Double-click it OR open via Visual Studio
+
+---
+
+## ▶️ Run the Backend
+
+1. Set the **API project as Startup Project**
+2. Run the project using:
+
+- ▶️ Run button in Visual Studio
+- Ensure it runs with **HTTPS**
+
+---
+
 
 The backend API base URL will be similar to:
 
